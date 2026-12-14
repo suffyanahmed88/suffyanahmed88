@@ -6,6 +6,7 @@ Full-stack engineer working on backend systems and applied AI. I build web produ
 
 | Project | What it does | Worth a look |
 |---|---|---|
+| [Support Ops Agent](https://github.com/suffyanahmed88/support-ops-agent) | Investigates support tickets and pauses risky actions until a person approves them | Policy enforced in code rather than by the model, refunds tested against process crashes, 157 tests that include prompt injection |
 | [LLM Trace Platform](https://github.com/suffyanahmed88/llm-trace-platform) | Records what LLM apps do and reports cost, latency and errors | Queued ingest that tolerates duplicates and out-of-order data, unknown costs kept unknown, 100 tests with integration runs on real Postgres and Redis |
 | [AI PR Reviewer](https://github.com/suffyanahmed88/AI-PR-Reviewer) | Reviews GitHub pull requests with an LLM and posts inline findings | Jobs claimed with row locks and expiring leases, secrets redacted before any model call, dependency checks against OSV |
 | [AI Document Intelligence](https://github.com/suffyanahmed88/AI-Document-Processing-Pipeline) | Answers questions about uploaded documents, with page-level citations | Celery ingestion with retries, Qdrant vector search, structured LLM output behind swappable providers |
