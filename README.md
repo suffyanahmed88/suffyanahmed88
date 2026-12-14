@@ -7,7 +7,7 @@ Full-stack engineer working on backend systems and applied AI. I build web produ
 | Project | What it does | Worth a look |
 |---|---|---|
 | [Support Ops Agent](https://github.com/suffyanahmed88/support-ops-agent) | Investigates support tickets and pauses risky actions until a person approves them | Policy enforced in code rather than by the model, refunds tested against process crashes, 157 tests that include prompt injection |
-| [LLM Trace Platform](https://github.com/suffyanahmed88/llm-trace-platform) | Records what LLM apps do and reports cost, latency and errors | Queued ingest that tolerates duplicates and out-of-order data, unknown costs kept unknown, 100 tests with integration runs on real Postgres and Redis |
+| [LLM Trace Platform](https://github.com/suffyanahmed88/llm-trace-platform) | Records what LLM apps do through a TypeScript SDK and shows cost, latency and errors in a dashboard | Queued ingest that tolerates duplicates and out-of-order data, an SDK that never throws into the host app, 171 tests that include browser and accessibility checks |
 | [Usage Billing Platform](https://github.com/suffyanahmed88/usage-billing-platform) | Meters usage, applies tiered pricing and issues invoices for many businesses | Exact decimal money, invoices the database itself refuses to change, billing runs that are safe to repeat, 153 tests |
 | [AI PR Reviewer](https://github.com/suffyanahmed88/AI-PR-Reviewer) | Reviews GitHub pull requests with an LLM and posts inline findings | Jobs claimed with row locks and expiring leases, secrets redacted before any model call, dependency checks against OSV |
 | [AI Document Intelligence](https://github.com/suffyanahmed88/AI-Document-Processing-Pipeline) | Answers questions about uploaded documents, with page-level citations | Celery ingestion with retries, Qdrant vector search, structured LLM output behind swappable providers |
@@ -20,4 +20,4 @@ Full-stack engineer working on backend systems and applied AI. I build web produ
 - **Frontend:** TypeScript, React, Next.js, Tailwind CSS
 - **Data:** PostgreSQL, Redis, Qdrant, Supabase
 - **AI:** retrieval-augmented generation, tool calling, structured output, prompt-injection defences
-- **Delivery:** Docker, GitHub Actions, pytest, Vitest, Alembic
+- **Delivery:** Docker, GitHub Actions, pytest, Vitest, Playwright, Alembic
