@@ -1,0 +1,20 @@
+# Suffyan Ahmed
+
+Full-stack engineer working on backend systems and applied AI. I build web products end to end with Python and TypeScript, and I care most about the parts that are hard to get right: data isolation, background work that survives failures, and AI features that stay within limits the model cannot change.
+
+## Featured work
+
+| Project | What it does | Worth a look |
+|---|---|---|
+| [AI PR Reviewer](https://github.com/suffyanahmed88/AI-PR-Reviewer) | Reviews GitHub pull requests with an LLM and posts inline findings | Jobs claimed with row locks and expiring leases, secrets redacted before any model call, dependency checks against OSV |
+| [AI Document Intelligence](https://github.com/suffyanahmed88/AI-Document-Processing-Pipeline) | Answers questions about uploaded documents, with page-level citations | Celery ingestion with retries, Qdrant vector search, structured LLM output behind swappable providers |
+| [CipherVault](https://github.com/suffyanahmed88/Secret-Vault-SAAS) | Stores secrets and shares them through expiring or one-time links | AES-256-GCM at rest, Argon2id passwords, one-time reads that stay safe under concurrency |
+| [Helpdesk](https://github.com/suffyanahmed88/Helpdesk-fullstack) | Customer support inbox with roles, SLAs and analytics | Layered FastAPI backend, server-side role checks, tests for access rules and SLA logic |
+
+## Tools I work with
+
+- **Backend:** Python, FastAPI, SQLAlchemy, Celery
+- **Frontend:** TypeScript, React, Next.js, Tailwind CSS
+- **Data:** PostgreSQL, Redis, Qdrant, Supabase
+- **AI:** retrieval-augmented generation, tool calling, structured output, prompt-injection defences
+- **Delivery:** Docker, pytest, Alembic
