@@ -6,6 +6,7 @@ Full-stack engineer working on backend systems and applied AI. I build web produ
 
 | Project | What it does | Worth a look |
 |---|---|---|
+| [LLM Trace Platform](https://github.com/suffyanahmed88/llm-trace-platform) | Records what LLM apps do and reports cost, latency and errors | Queued ingest that tolerates duplicates and out-of-order data, unknown costs kept unknown, 100 tests with integration runs on real Postgres and Redis |
 | [AI PR Reviewer](https://github.com/suffyanahmed88/AI-PR-Reviewer) | Reviews GitHub pull requests with an LLM and posts inline findings | Jobs claimed with row locks and expiring leases, secrets redacted before any model call, dependency checks against OSV |
 | [AI Document Intelligence](https://github.com/suffyanahmed88/AI-Document-Processing-Pipeline) | Answers questions about uploaded documents, with page-level citations | Celery ingestion with retries, Qdrant vector search, structured LLM output behind swappable providers |
 | [CipherVault](https://github.com/suffyanahmed88/Secret-Vault-SAAS) | Stores secrets and shares them through expiring or one-time links | AES-256-GCM at rest, Argon2id passwords, one-time reads that stay safe under concurrency |
@@ -13,8 +14,8 @@ Full-stack engineer working on backend systems and applied AI. I build web produ
 
 ## Tools I work with
 
-- **Backend:** Python, FastAPI, SQLAlchemy, Celery
+- **Backend:** Python, FastAPI, SQLAlchemy, Celery, Node.js, NestJS
 - **Frontend:** TypeScript, React, Next.js, Tailwind CSS
 - **Data:** PostgreSQL, Redis, Qdrant, Supabase
 - **AI:** retrieval-augmented generation, tool calling, structured output, prompt-injection defences
-- **Delivery:** Docker, pytest, Alembic
+- **Delivery:** Docker, GitHub Actions, pytest, Vitest, Alembic
